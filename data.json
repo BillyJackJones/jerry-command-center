@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "alloy_members": 70,
+    "alloy_target": 95,
+    "finance_hub_url": "https://docs.google.com/spreadsheets/d/1Q5W1fbvzUCOXwbNwtsLA7j8h8bIchpHUWPUph6I667Q/edit"
+  },
+  "tasks": [
+    {"id": "t1", "content": "Creative for ads", "due_date": "2026-03-13", "project": "Alloy", "priority": 2, "status": "overdue"},
+    {"id": "t2", "content": "Refine Alloy ad strategy from Chase & Dustin huddle", "due_date": "2026-03-12", "project": "Alloy", "priority": 3, "status": "overdue"},
+    {"id": "t3", "content": "Build Alloy CRM section", "due_date": "2026-03-13", "project": "Jerry", "priority": 2, "status": "overdue"},
+    {"id": "t4", "content": "Build Meridian CRM section", "due_date": "2026-03-18", "project": "Meridian", "priority": 2, "status": "upcoming"},
+    {"id": "t5", "content": "Build Premier CRM section", "due_date": "2026-03-20", "project": "Premier", "priority": 2, "status": "upcoming"},
+    {"id": "t6", "content": "Get ChatGPT to recommend Alloy", "due_date": "2026-03-25", "project": "Alloy", "priority": 3, "status": "upcoming"},
+    {"id": "t7", "content": "Mobile/dashboard hosting pass", "due_date": "2026-03-31", "project": "Jerry", "priority": 3, "status": "upcoming"}
+  ],
+  "premier_clients": [
+    {"id": "p1", "name": "Client A", "sessions_per_week": 2, "rate": 150, "method": "cash", "monthly_revenue": 1200, "notes": "", "active": true},
+    {"id": "p2", "name": "Client B", "sessions_per_week": 2, "rate": 150, "method": "cash", "monthly_revenue": 1200, "notes": "", "active": true},
+    {"id": "p3", "name": "Client C", "sessions_per_week": 2, "rate": 150, "method": "cash", "monthly_revenue": 1200, "notes": "", "active": true},
+    {"id": "p4", "name": "Client D", "sessions_per_week": 4, "rate": 300, "method": "stripe", "monthly_revenue": 300, "notes": "", "active": true},
+    {"id": "p5", "name": "Client E", "sessions_per_week": 4, "rate": 300, "method": "stripe", "monthly_revenue": 300, "notes": "", "active": true}
+  ],
+  "ideas": [
+    {"id": 1, "text": "Integrate with Things 3 for projects and daily todos", "tag": "meridian", "date": "2026-02-28"},
+    {"id": 2, "text": "Ask clients for Meridian reviews early — build social proof", "tag": "meridian", "date": "2026-02-28"},
+    {"id": 3, "text": "Forward Manus emails to Jerry for parsing and dashboard updates", "tag": "meridian", "date": "2026-02-28"},
+    {"id": 4, "text": "NotebookLM connection — pipe learning content into second brain", "tag": "learning", "date": "2026-03-01"},
+    {"id": 5, "text": "Set up N8N on Mac mini for token-free automations (daily reports, Manus emails, Meta ad summaries, Alloy updates). Also a sellable skill for Meridian clients.", "tag": "meridian", "date": "2026-03-01"}
+  ],
+  "clients": [
+    {"id": 1, "name": "Mike R.", "business": "Chiropractic clinic", "business_type": "chiropractic", "status": "warm", "notes": "Complained about no-show rate and missed follow-ups", "last_contact": "2026-03-04", "next_action": "Book 20-min workflow audit call", "follow_up_date": "2026-03-06", "deal_value": 1200},
+    {"id": 2, "name": "Sarah T.", "business": "Home Inspection", "business_type": "home inspection", "status": "warm", "notes": "Manual scheduling, no CRM, word-of-mouth only", "last_contact": "2026-03-03", "next_action": "Send Loom with 2 automation wins", "follow_up_date": "2026-03-06", "deal_value": 1000},
+    {"id": 3, "name": "Dave L.", "business": "Restaurant", "business_type": "restaurant", "status": "contacted", "notes": "Interested in automating reviews and reservations", "last_contact": "2026-03-05", "next_action": "Send quick 3-option pilot offer", "follow_up_date": "2026-03-07", "deal_value": 1500}
+  ],
+  "revenue": [
+    {"id": 1, "source": "Alloy Personal Training", "amount": 1100.0, "month": "2026-03", "notes": ""},
+    {"id": 2, "source": "PT Clients - Premier Strength", "amount": 5650.0, "month": "2026-03", "notes": "~20 clients, Billy Jack + Lauren"},
+    {"id": 3, "source": "Peptides & Supplements", "amount": 1000.0, "month": "2026-03", "notes": "Research peptides sales"}
+  ],
+  "milestones": [
+    {"id": 1, "label": "Hit $10,000/month cashflow", "status": "active", "target_date": "2026-05-01"},
+    {"id": 2, "label": "Reach 95 Alloy Members", "status": "active", "target_date": "2026-05-01"},
+    {"id": 3, "label": "File Chapter 7 Bankruptcy", "status": "pending", "target_date": "2026-03-25"},
+    {"id": 4, "label": "Launch Meridian Solutions", "status": "pending", "target_date": "2026-03-25"},
+    {"id": 5, "label": "Land First Meridian Client", "status": "pending", "target_date": "2026-04-15"}
+  ],
+  "alloy_onboarding": {
+    "month": "March",
+    "updated_at": "2026-03-15",
+    "count_first_pt": 2,
+    "count_showed": 2,
+    "count_signed": 2,
+    "members": [
+      {"name": "Jennifer Kerber", "first_pt_session": "3/3/2026", "showed": true, "signed": true},
+      {"name": "Nupur", "first_pt_session": "3/3/2026", "showed": true, "signed": true}
+    ]
+  },
+  "meta_ads": {
+    "last_updated": "2026-03-12",
+    "spend": 1283.43,
+    "impressions": 42910,
+    "clicks": 1775,
+    "ctr_pct": 4.14,
+    "cpm": 29.91,
+    "cpc": 0.72,
+    "leads": 20,
+    "cpl": 50.35
+  }
+}
